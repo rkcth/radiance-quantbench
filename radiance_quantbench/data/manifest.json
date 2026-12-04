@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "files": {
+    "bfcl_400.jsonl": {
+      "sha256": "14d63088b22feb6a9d9e56c8fa81580a3c461d2579bf8574639421cc84ae736d",
+      "bytes": 340495,
+      "rows": 400,
+      "source": "gorilla-llm/BFCL (simple 400)",
+      "license": "Apache-2.0"
+    },
+    "bfcl_400_mixed.jsonl": {
+      "sha256": "4ea048b7b18b8f3742b398dba075bd07a3cad0b90d5976c524defbf92e9c614c",
+      "bytes": 596420,
+      "rows": 400,
+      "source": "gorilla-llm/BFCL (mixed 400)",
+      "license": "Apache-2.0"
+    },
+    "bigcodebench_hard_148.jsonl": {
+      "sha256": "bb52fa509af019d4baf43a90c283606b80c99f1a6368750381505c4c0193f874",
+      "bytes": 1344676,
+      "rows": 148,
+      "source": "bigcode/bigcodebench-hard (v0.1.4)",
+      "license": "Apache-2.0"
+    },
+    "aime_2024_2025_60.jsonl": {
+      "sha256": "7ac07fad6bf2d7e2043a521344478d000d7dba34b445badd8e573153b805c829",
+      "bytes": 30799,
+      "rows": 60,
+      "source": "AIME 2024 + AIME 2025 (60 competition problems)",
+      "license": "MIT / Public Competition Problems"
+    },
+    "IFBench_test.jsonl": {
+      "sha256": "d2ada7da94a38cfe406351614c4e686846ed2da6d1b339db95fa5ead19554a4a",
+      "bytes": 421499,
+      "rows": 300,
+      "source": "allenai/IFBench (data/IFBench_test.jsonl)",
+      "license": "Apache-2.0"
+    }
+  }
+}

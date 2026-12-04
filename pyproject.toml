@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radiance-quantbench"
+version = "1.0.0"
+description = "Quantization discrimination benchmark suite for Radiance inference servers"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Radiance QuantBench Contributors"},
+]
+keywords = ["radiance", "quantization", "benchmark", "llm", "evaluation"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "absl-py>=2.0",
+    "emoji>=2.10",
+    "immutabledict>=4.0",
+    "langdetect>=1.0.9",
+    "nltk>=3.8",
+    "pillow>=10.0",
+    "syllapy>=0.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://codeberg.org/rkcth/radiance-quantbench"
+Repository = "https://codeberg.org/rkcth/radiance-quantbench"
+Mirror = "https://github.com/rkcth/radiance-quantbench"
+
+[project.scripts]
+radiance-quantbench = "radiance_quantbench.cli:main"
+radiance-quantbench-compare = "radiance_quantbench.compare:main"
+
+[tool.setuptools.packages.find]
+include = ["radiance_quantbench*"]
+
+[tool.setuptools.package-data]
+radiance_quantbench = [
+    "data/*.jsonl",
+    "data/manifest.json",
+    "vendor/IFBench/LICENSE",
+    "vendor/IFBench/*.py",
+    "vendor/IFBench/ifbench/*.py",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
